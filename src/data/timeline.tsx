@@ -7,7 +7,7 @@ export const milestones: Milestone[] = [
     stage: "Milestone 1",
     title: "Foundation",
     subtitle: "Entry & Analytical Core",
-    date: "2022 - 2023",
+    date: "2024",
     icon: <GraduationCap className="w-5 h-5" />,
     bullets: [
       "Admitted to IIT Jodhpur via JEE Advanced",
@@ -19,7 +19,7 @@ export const milestones: Milestone[] = [
     stage: "Milestone 2",
     title: "Electrical Engineering",
     subtitle: "Circuits & Signal Processing",
-    date: "2023 - 2024",
+    date: "2024 - 2028",
     icon: <Cpu className="w-5 h-5" />,
     bullets: [
       "Familiarized with electrical circuits, circuit laws, and hardware design",
